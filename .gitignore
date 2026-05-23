@@ -1,0 +1,30 @@
+# 虚拟环境
+.venv/
+.venv1/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE 设置
+.idea/
+
+# 大型数据文件
+*.csv
+
+# 训练好的模型权重
+*.pth
+
+# PDF 文档
+*.pdf
+
+# 输出图片
+*.png
+
+# 指标/评估文件
+metrics/
+
+# 系统文件
+Thumbs.db
+.DS_Store
