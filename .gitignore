@@ -10,8 +10,9 @@ __pycache__/
 # IDE 设置
 .idea/
 
-# 大型数据文件
+# 大型数据文件（排除特定CSV）
 *.csv
+!21data_final_fix.csv
 
 # 训练好的模型权重
 *.pth
